@@ -28,10 +28,4 @@ A scalable content management system designed for high traffic.
 * **Tech:** Python, Database Optimization
 * **Key Challenge:** Optimized query performance for handling large datasets.
 
----
 
-### 📊 Daily Activity
-* **2025 Contributions:** 470+ (See graph below)
-* **Consistency:** I code every single day.
-
-![Bedri's GitHub stats](https://github-readme-stats.vercel.app/api?username=itsbedri&show_icons=true&theme=radical&hide=stars)
